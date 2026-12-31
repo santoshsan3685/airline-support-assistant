@@ -221,3 +221,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- Project rules ----
+
+# Course material (never publish)
+course-materials/
+# All notebooks are ignored so the course notebook cannot be committed by accident.
+# To publish an original notebook, add an exception, e.g. !notebooks/my-analysis.ipynb
+*.ipynb
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+.envrc
+*.pem
+*.key
+secrets/
+credentials*.json
+service-account*.json
+
+# Temporary, editor and OS files
+.ipynb_checkpoints/
+tmp/
+*.tmp
+*.log
+*.swp
+.DS_Store
